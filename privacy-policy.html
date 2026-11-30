@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — NetShield Plus | سياسة الخصوصية — درع الشبكة بلس</title>
+  <style>
+    :root { --bg:#02050D; --card:#0B1836; --accent:#26D6FF; --text:#FFFFFF; --muted:#B8D4F5; --border:#26D6FF; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Arabic",Arial,sans-serif;
+      background:radial-gradient(circle at top right,#0C2558 0%,var(--bg) 55%);
+      color:var(--text);
+      line-height:1.8;
+      padding:24px 16px 48px;
+    }
+    .wrap { max-width:840px; margin:0 auto; }
+    header {
+      display:flex; justify-content:space-between; align-items:center;
+      flex-wrap:wrap; gap:12px; margin-bottom:20px; padding-bottom:14px;
+      border-bottom:1px solid rgba(38,214,255,0.35);
+    }
+    h1 { margin:0; font-size:1.45rem; color:var(--accent); }
+    .meta {
+      background:rgba(38,214,255,0.08);
+      border:1px solid rgba(38,214,255,0.3);
+      border-radius:12px;
+      padding:12px 16px;
+      margin-bottom:18px;
+      font-size:0.93rem;
+      color:var(--muted);
+    }
+    .meta strong { color:var(--text); }
+    .lang-btns { display:flex; gap:8px; }
+    button {
+      background:#0B1836; color:var(--text); border:1.5px solid var(--accent);
+      border-radius:12px; padding:8px 16px; font-weight:700; cursor:pointer;
+    }
+    button.active {
+      background:linear-gradient(180deg,#38D6FF,#1877F2,#0B4BC8);
+      color:#FFF; border-color:transparent;
+    }
+    .card {
+      background:linear-gradient(180deg,#0B1836,#040A18,#02050D);
+      border:1.5px solid var(--border); border-radius:18px; padding:24px;
+      box-shadow:0 6px 0 #072A6B, 0 0 28px rgba(38,214,255,0.22);
+    }
+    h2 { color:var(--accent); font-size:1.08rem; margin:22px 0 8px; }
+    p { margin:0 0 12px; }
+    ul { margin:0 0 14px; padding-inline-start:22px; }
+    li { margin-bottom:7px; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    footer { text-align:center; color:var(--muted); font-size:0.92rem; margin-top:24px; }
+    .hidden { display:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1 id="pageTitle">سياسة الخصوصية — درع الشبكة بلس (NetShield Plus)</h1>
+      <div class="lang-btns">
+        <button id="btnAr" class="active" onclick="setLang('ar')">العربية</button>
+        <button id="btnEn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main class="card">
+      <section id="secAr" dir="rtl">
+        <div class="meta">
+          <strong>التطبيق:</strong> درع الشبكة بلس (NetShield Plus) &nbsp;•&nbsp;
+          <strong>المعرّف:</strong> <code>com.netshieldplus</code> &nbsp;•&nbsp;
+          <strong>الإصدار:</strong> 1.0.0<br>
+          <strong>آخر تحديث:</strong> ديسمبر 2026 &nbsp;•&nbsp;
+          <strong>بريد المطوّر:</strong> <a href="mailto:mujahidyemeny@gmail.com">mujahidyemeny@gmail.com</a>
+        </div>
+
+        <p>يحترم تطبيق <strong>درع الشبكة بلس (NetShield Plus)</strong> خصوصيتك بالكامل، وتوضح هذه السياسة بشفافية كيفية عمل كل ميزة وإذن على جهازك:</p>
+
+        <h2>1. جدار الحماية المحلي على الجهاز (VpnService)</h2>
+        <ul>
+          <li>يستخدم التطبيق واجهة <code>Android VpnService</code> حصرياً لإنشاء جدار حماية محلي يعمل بالكامل داخل جهازك لحجب Wi-Fi و/أو بيانات الجوال عن التطبيقات التي تختارها (مع تغطية IPv4 وIPv6 بنمط الإغلاق الآمن Fail-Closed)، بما يشمل إلغاء الحظر المؤقت، وميزانية البيانات اليومية، وإغلاق الخلفية فقط.</li>
+          <li>لا يرتبط التطبيق بأي خادم VPN خارجي، ولا يتم توجيه حركة الإنترنت خارج جهازك أو تسجيلها أو تحليلها أو بيعها لأي طرف.</li>
+        </ul>
+
+        <h2>2. قائمة التطبيقات وبيانات الاستخدام (QUERY_ALL_PACKAGES و PACKAGE_USAGE_STATS)</h2>
+        <ul>
+          <li>تُستخدم صلاحية عرض التطبيقات وإحصائيات الاستخدام محلياً فقط داخل جهازك لإظهار قائمة التطبيقات المثبتة وتطبيقات النظام لإنشاء قواعد الحجب، وحساب استهلاك بيانات الجوال والواي فاي (اليومي والأسبوعي والشهري)، وتطبيق ميزانية البيانات اليومية، وتحديد التطبيقات النشطة التي تستهلك البطارية.</li>
+          <li>لا يتم إرسال قائمة تطبيقاتك المثبتة أو سجل استخدامك إلى أي خادم خارجي أبداً، ويظهر إفصاح واضح داخل التطبيق قبل طلب هذه الصلاحيات.</li>
+        </ul>
+
+        <h2>3. صلاحية الموقع وحالة الهاتف (اختيارية)</h2>
+        <ul>
+          <li>تُطلب فقط داخل صفحات «مراقبة الشبكة» و«معلومات حول الهاتف» لعرض اسم شبكة Wi-Fi المتصل بها، وقوة الإشارة، ونوع الشبكة، وحالة شرائح الاتصال ودعم 5G محلياً على الشاشة فقط.</li>
+          <li>لا يتم تتبع موقعك في الخلفية أو تخزينه أو مشاركته مع أي جهة خارجية.</li>
+        </ul>
+
+        <h2>4. عداد سرعة الإنترنت وبطاقة البطارية (إشعارات نظام اختيارية)</h2>
+        <ul>
+          <li>عند تفعيلها من الإعدادات، يعرض التطبيق سرعة الإنترنت الحية في شريط الحالة و/أو بطاقة البطارية والشحن والحرارة والتنبيهات الذكية عبر إشعارات أندرويد القياسية (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>) دون الحاجة لإذن الظهور فوق التطبيقات (<code>SYSTEM_ALERT_WINDOW</code>).</li>
+          <li>يقرأ التطبيق معلومات العتاد والبطارية (مثل اسم الجهاز التجاري، الرام، التخزين، الحرارة، الشحن) محلياً للعرض فقط دون جمعها أو إرسالها.</li>
+        </ul>
+
+        <h2>5. قفل التطبيق بالبصمة/النقش والتشغيل التلقائي بعد إعادة التشغيل</h2>
+        <ul>
+          <li>يعتمد قفل التطبيق الاختياري على واجهة النظام الآمنة <code>Android BiometricPrompt</code> محلياً؛ ولا يصل التطبيق إلى بيانات بصمتك أو رمز قفل جهازك ولا يخزّنها.</li>
+          <li>تُستخدم صلاحية التشغيل بعد الإقلاع (<code>RECEIVE_BOOT_COMPLETED</code>) حصرياً لاستعادة جدار الحماية والعدادات التي فعّلتها بنفسك تلقائياً بعد إعادة تشغيل الهاتف.</li>
+        </ul>
+
+        <h2>6. فحص التحديثات والإشعارات الرسمية عن بُعد (للقراءة فقط)</h2>
+        <ul>
+          <li>يقرأ التطبيق بشكل دوري ملف إعدادات JSON عاماً وصغيراً للقراءة فقط عبر اتصال HTTPS مشفّر للتحقق من توفر إصدار أحدث على متجر Google Play أو عرض تنبيهات الخدمة المهمة، ولا يُعطّل هذا الفحص جدار الحماية النشط على جهازك أبداً.</li>
+          <li>توجّه روابط التحديث حصرياً إلى صفحة التطبيق الرسمية على متجر Google Play، ويمكنك كتم قناة إشعارات «التحديثات والإشعارات الرسمية» في أي وقت من إعدادات النظام.</li>
+          <li>لا يتم رفع أي بيانات شخصية أو معرّف جهاز أو عنوان IP مُخزَّن أو قائمة تطبيقات أثناء هذا الفحص.</li>
+        </ul>
+
+        <h2>7. لا إعلانات، لا تتبع، لا حسابات، وحماية خصوصية الأطفال</h2>
+        <ul>
+          <li>لا يتطلب التطبيق إنشاء حساب، ولا يحتوي على أي مكتبات إعلانات أو تحليلات أو تتبع، ولا يستخدم خدمة إمكانية الوصول (<code>AccessibilityService</code>) أو الميكروفون أو الكاميرا أو تسجيل الشاشة.</li>
+          <li>لا نجمع عن عمد أي بيانات شخصية من أي مستخدم بما في ذلك الأطفال دون سن 13 عاماً، ولا نبيع أو نشارك أي بيانات مستخدمين مع أطراف ثالثة.</li>
+        </ul>
+
+        <h2>8. أمان البيانات المحلية وحذفها</h2>
+        <ul>
+          <li>تُحفظ تفضيلاتك وقواعد الحجب محلياً داخل مساحة التخزين الخاصة بالتطبيق فقط، وجميع ملفات التفضيلات (بما في ذلك تخزين الإقلاع الآمن Device Protected Storage) مستثناة من النسخ الاحتياطي السحابي ونقل البيانات.</li>
+          <li>يمكنك مسح جميع بياناتك المحلية فوراً من داخل التطبيق عبر «الإعدادات ← إعادة تعيين» أو عبر إلغاء تثبيت التطبيق.</li>
+        </ul>
+
+        <h2>9. التواصل والدعم الفني</h2>
+        <ul>
+          <li>لأي استفسار حول الخصوصية أو الدعم الفني، تواصل معنا عبر البريد الإلكتروني: <a href="mailto:mujahidyemeny@gmail.com">mujahidyemeny@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <section id="secEn" dir="ltr" class="hidden">
+        <div class="meta">
+          <strong>App:</strong> NetShield Plus (درع الشبكة بلس) &nbsp;•&nbsp;
+          <strong>Package:</strong> <code>com.netshieldplus</code> &nbsp;•&nbsp;
+          <strong>Version:</strong> 1.0.0<br>
+          <strong>Last Updated:</strong> December 2026 &nbsp;•&nbsp;
+          <strong>Developer Contact:</strong> <a href="mailto:mujahidyemeny@gmail.com">mujahidyemeny@gmail.com</a>
+        </div>
+
+        <p><strong>NetShield Plus</strong> respects your privacy and transparently explains how every feature and permission works on your device:</p>
+
+        <h2>1. Local On-Device Firewall (VpnService)</h2>
+        <ul>
+          <li>NetShield Plus uses Android's <code>VpnService</code> strictly to create a local, on-device firewall that blocks Wi-Fi and/or mobile data for apps you select (IPv4 &amp; IPv6 fail-closed), including Temporary Unblock, Daily Data Budgets, and Block Background Only.</li>
+          <li>No external VPN server is used. Your network traffic is never routed outside your device, logged, analyzed, or sold.</li>
+        </ul>
+
+        <h2>2. Installed Apps &amp; Usage Access (QUERY_ALL_PACKAGES &amp; PACKAGE_USAGE_STATS)</h2>
+        <ul>
+          <li>Used strictly locally on your device to display installed user and system apps for firewall rules, compute daily/weekly/monthly Mobile &amp; Wi-Fi data usage, enforce Daily Data Budgets, detect foreground apps, and identify active battery-draining apps.</li>
+          <li>Your installed app inventory and usage statistics never leave your device, and prominent in-app disclosures are presented before accessing these permissions.</li>
+        </ul>
+
+        <h2>3. Location &amp; Phone State Permissions (Optional)</h2>
+        <ul>
+          <li>Requested only inside Network Monitor and About Phone Info to display your connected Wi-Fi SSID, cellular signal strength, network type, SIM slot status, and 5G radio capability locally on screen.</li>
+          <li>Your location is never tracked in the background, stored, or transmitted off your device.</li>
+        </ul>
+
+        <h2>4. Status Bar Speed &amp; Lock-Screen Battery Indicators (Optional Notifications)</h2>
+        <ul>
+          <li>When enabled in Settings, displays live internet speed and/or battery charging wattage, temperature, and smart alerts via standard Android notifications (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>) — without requiring Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>).</li>
+          <li>Hardware and battery diagnostics (commercial device name, RAM, storage, sensors, charging metrics) are read strictly locally for on-screen display and are never transmitted.</li>
+        </ul>
+
+        <h2>5. Biometric App Lock &amp; Boot Auto-Start</h2>
+        <ul>
+          <li>Optional Fingerprint/Pattern/PIN app lock relies strictly on Android's system <code>BiometricPrompt</code> locally; NetShield Plus never accesses or stores biometric data or device credentials.</li>
+          <li><code>RECEIVE_BOOT_COMPLETED</code> is used solely to restore the local firewall and status indicators you enabled after a device restart.</li>
+        </ul>
+
+        <h2>6. Remote Update Check &amp; Official Announcements (Read-Only)</h2>
+        <ul>
+          <li>Periodically reads a tiny public read-only JSON configuration file over HTTPS to check for newer Google Play versions and display important service announcements. This check never disables your active local VPN firewall.</li>
+          <li>All update links point strictly to the official NetShield Plus listing on Google Play. You can mute the "Updates &amp; Announcements" notification channel anytime in Android Settings.</li>
+          <li>Zero personal data, device identifiers, or installed app lists are uploaded during this read-only check.</li>
+        </ul>
+
+        <h2>7. No Ads, No Analytics, No Accounts &amp; Children's Privacy</h2>
+        <ul>
+          <li>NetShield Plus requires no account, includes no advertising or analytics SDKs, and does not use <code>AccessibilityService</code>, Microphone, Camera, or Screen Recording permissions.</li>
+          <li>We do not knowingly collect personal data from anyone, including children under 13, and we never sell or share user data with third parties.</li>
+        </ul>
+
+        <h2>8. Local Data Security &amp; Deletion</h2>
+        <ul>
+          <li>All local preferences and firewall rules remain strictly in Android's private app storage, and every local preference file (including Device Protected Storage) is excluded from cloud backup and device-to-device transfer.</li>
+          <li>You can erase all local data immediately via Settings → Reset or by uninstalling NetShield Plus.</li>
+        </ul>
+
+        <h2>9. Contact</h2>
+        <ul>
+          <li>For privacy questions or technical support, contact us at: <a href="mailto:mujahidyemeny@gmail.com">mujahidyemeny@gmail.com</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <a id="otherLink" href="terms-of-service.html">شروط الخدمة</a> • NetShield Plus (<code>com.netshieldplus</code>) — <a href="mailto:mujahidyemeny@gmail.com">mujahidyemeny@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isAr = lang === 'ar';
+      document.documentElement.lang = isAr ? 'ar' : 'en';
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      document.getElementById('pageTitle').textContent = isAr
+        ? 'سياسة الخصوصية — درع الشبكة بلس (NetShield Plus)'
+        : 'Privacy Policy — NetShield Plus';
+      document.getElementById('otherLink').textContent = isAr ? 'شروط الخدمة' : 'Terms of Service';
+      document.getElementById('secAr').classList.toggle('hidden', !isAr);
+      document.getElementById('secEn').classList.toggle('hidden', isAr);
+      document.getElementById('btnAr').classList.toggle('active', isAr);
+      document.getElementById('btnEn').classList.toggle('active', !isAr);
+    }
+    (function () {
+      var navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+      setLang(navLang.startsWith('ar') ? 'ar' : 'en');
+    })();
+  </script>
+</body>
+</html>
